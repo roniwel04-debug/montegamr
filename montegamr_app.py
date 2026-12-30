@@ -124,7 +124,7 @@ st.markdown(
     <div class="hero-header">
         <div>
             <p class="brand-title">⚡ MONTEGAMR</p>
-            <p class="brand-sub">Monitoring Tegangan AMR &bull; UID Aceh (Aceh, Pulau Weh &amp; Pulau Simeulue)</p>
+            <p class="brand-sub">Monitoring Tegangan AMR &bull; UID Aceh</p>
         </div>
         <div class="logo-group">
             <span class="logo-pill logo-pln">⚡ PLN</span>
